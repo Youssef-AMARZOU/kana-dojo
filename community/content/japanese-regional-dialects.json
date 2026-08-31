@@ -187,5 +187,12 @@
   "english": "troublesome / annoying",
   "region": "Hiroshima",
   "note": "Common Hiroshima dialect expression used when something feels bothersome or tiring. (Set 7)"
+},
+  {
+  "dialect": "〜へん",
+  "standardJapanese": "〜ない",
+  "english": "negative form",
+  "region": "Kansai",
+  "note": "Example: 食べへん = 食べない。 (Set 6)"
 }
 ]
